@@ -1,57 +1,57 @@
 <div align="center">
 
-# 🎵 Uca
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:FFDE59&height=250&section=header&text=Uca&fontSize=68&fontColor=ffffff&fontAlignY=36&desc=Pemutar%20musik%20yang%20bisa%20kamu%20bentuk%20sendiri&descSize=19&descAlignY=58&animation=twinkling" alt="Uca" width="100%"/>
 
-**Pemutar musik yang bisa kamu bentuk sendiri.**
-*A music player you can shape your own way.*
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&duration=2800&pause=700&color=FFDE59&center=true&vCenter=true&width=380&lines=Bentuk+musikmu+sendiri;Shape+your+own+player;Tema+UcaLook;Update+otomatis" alt="Uca"/>
 
-![Platform](https://img.shields.io/badge/platform-Android-3DDC84?logo=android&logoColor=white)
-![Release](https://img.shields.io/github/v/release/uca-Notdev/uca-rilis?label=terbaru&color=FFDE59&labelColor=000000)
-![License](https://img.shields.io/badge/license-GPL--3.0-black)
-
-[**⬇️ Unduh APK terbaru**](https://github.com/uca-Notdev/uca-rilis/releases/latest)
-
+<p>
+<img src="https://img.shields.io/github/v/release/uca-Notdev/uca-rilis?style=for-the-badge&label=Terbaru&color=FFDE59" alt="Versi terbaru"/>
+<img src="https://img.shields.io/github/downloads/uca-Notdev/uca-rilis/total?style=for-the-badge&label=Unduhan&color=151515" alt="Unduhan"/>
+<img src="https://img.shields.io/github/stars/uca-Notdev/uca-rilis?style=for-the-badge&color=151515&logo=github" alt="Stars"/>
+</p>
+<p>
+<img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android"/>
+<img src="https://img.shields.io/badge/License-GPL--3.0-151515?style=for-the-badge" alt="GPL-3.0"/>
+</p>
+<p>
+<a href="https://github.com/uca-Notdev/uca-rilis/releases/latest"><img src="https://img.shields.io/badge/UNDUH-Uca.apk-d4a900?style=for-the-badge&logo=android&logoColor=white" alt="Unduh Uca"/></a>
+<a href="https://github.com/uca-Notdev/UcaMusic/releases/latest"><img src="https://img.shields.io/badge/COBA-Uca_Music-1FCB5A?style=for-the-badge&logo=android&logoColor=white" alt="Coba Uca Music"/></a>
+</p>
 </div>
 
----
+<h2 align="center"><img src="https://api.iconify.design/line-md/folder-twotone.svg?color=%23FFDE59" alt="" width="28"/> Tentang Repo Ini</h2>
 
-## ✨ Tentang repo ini
+<p align="center">Ini repo <b>rilis</b> Uca. Semua yang dipakai aplikasi lewat internet disimpan di sini.</p>
 
-Ini adalah repo **rilis** Uca. Di sini tersimpan semua yang dipakai aplikasi lewat internet:
+<table>
+<tr><td width="50%" align="center" valign="top"><br><img src="https://api.iconify.design/line-md/download-loop.svg?color=%23FFDE59" alt="" width="44"/><br><b>Releases</b><br><sub>APK terbaru dan cek update</sub><br><br></td><td width="50%" align="center" valign="top"><br><img src="https://api.iconify.design/line-md/paint-drop.svg?color=%23FFDE59" alt="" width="44"/><br><b>themes/</b><br><sub>Galeri tema UcaLook</sub><br><br></td></tr>
+<tr><td width="50%" align="center" valign="top"><br><img src="https://api.iconify.design/line-md/clipboard-list.svg?color=%23FFDE59" alt="" width="44"/><br><b>spotify/</b><br><sub>Daftar kode fitur Spotify</sub><br><br></td><td width="50%" align="center" valign="top"><br><img src="https://api.iconify.design/line-md/cloud-alt-download-filled-loop.svg?color=%23FFDE59" alt="" width="44"/><br><b>models-v1</b><br><sub>Model fitur Sing dan bacaan kanji Jepang</sub><br><br></td></tr>
+</table>
 
-| Isi | Fungsi di aplikasi |
-| --- | --- |
-| **Releases** | APK terbaru dan pengecekan update (Pengaturan → Tentang) |
-| `themes/` | Galeri **UcaLook** (tema yang bisa diunduh) |
-| `spotify/` | Daftar kode untuk fitur Spotify |
-| Release `models-v1` | Model untuk fitur Sing dan bacaan kanji Jepang |
+> [!WARNING]
+> Jangan hapus atau ganti nama folder dan file di sini. Aplikasi membacanya langsung, jadi kalau hilang, fiturnya ikut mati.
 
-> ⚠️ Jangan hapus atau ganti nama folder dan file di sini. Aplikasi membacanya langsung, jadi kalau hilang, fiturnya ikut mati.
+<h2 align="center"><img src="https://api.iconify.design/line-md/arrow-align-bottom.svg?color=%23FFDE59" alt="" width="28"/> Cara Pasang</h2>
 
----
+| Langkah | Yang dilakukan |
+|:-:|:--|
+| **1** | Buka [Releases](https://github.com/uca-Notdev/uca-rilis/releases/latest) |
+| **2** | Unduh **`Uca.apk`** |
+| **3** | Buka file, izinkan pemasangan dari sumber ini, lalu pasang |
 
-## 📲 Pasang
+Update berikutnya muncul di **Pengaturan → Tentang**.
 
-1. Buka halaman [Releases](https://github.com/uca-Notdev/uca-rilis/releases/latest).
-2. Unduh **`Uca.apk`**.
-3. Buka file-nya, izinkan pemasangan dari sumber ini, lalu pasang.
+<h2 align="center"><img src="https://api.iconify.design/line-md/paint-drop.svg?color=%23FFDE59" alt="" width="28"/> UcaLook</h2>
 
-Update berikutnya muncul otomatis di **Pengaturan → Tentang**.
-
----
-
-## 🎨 UcaLook
-
-UcaLook adalah paket tampilan: warna, font, bentuk tombol, ikon, dan latar.
+<p align="center">Paket tampilan: warna, font, bentuk tombol, ikon, dan latar.</p>
 
 - **Pakai:** Pengaturan → Looks → pilih dari galeri.
-- **Bagikan:** lewat kode teks `UCALOOK1:…`, QR, atau file `.ucalook`.
+- **Bagikan:** kode teks `UCALOOK1:…`, QR, atau file `.ucalook`.
 - **Tambah punyamu:** lihat [`themes/README.md`](themes/README.md).
 
----
+<div align="center">
 
-## 📄 Lisensi
+<sub>© 2026 Uca</sub>
 
-Uca adalah perangkat lunak bebas di bawah **GNU General Public License v3.0 atau yang lebih baru**.
-
-© 2026 Uca
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:FFDE59&height=120&section=footer" alt="" width="100%"/>
+</div>
